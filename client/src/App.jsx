@@ -54,6 +54,7 @@ import Maintenance from "./pages/Maintenance";
 const MAINTENANCE_MODE = true; // set to false to bring the site back
 
 function App() {
+  if (MAINTENANCE_MODE) return <Maintenance />;
   return (
     <BrowserRouter>
       <Routes>
