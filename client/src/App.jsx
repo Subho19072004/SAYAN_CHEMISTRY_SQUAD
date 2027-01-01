@@ -49,6 +49,10 @@ import StudentForgotPassword from "./pages/student/ForgotPassword";
 import StudentVerifyOtp from "./pages/student/VerifyOtp";
 import StudentResetPassword from "./pages/student/ResetPassword";
 
+import Maintenance from "./pages/Maintenance";
+
+const MAINTENANCE_MODE = true; // set to false to bring the site back
+
 function App() {
   return (
     <BrowserRouter>
